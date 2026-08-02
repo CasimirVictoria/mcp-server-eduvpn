@@ -7,6 +7,32 @@ An open-source **Model Context Protocol (MCP) server** for controlling **EduVPN*
 
 ---
 
+## 🏗️ Architecture & Ecosystem Integration
+
+This server is part of a modular, sovereign **Academic Knowledge & AI Platform**:
+
+```
+                  ┌─────────────────────────────────────┐
+                  │          AGY-Bridge / PWA           │
+                  │   (Mobile Hub & Speech-to-Text)    │
+                  └──────────────────┬──────────────────┘
+                                     │
+                  ┌──────────────────┴──────────────────┐
+                  │    Google Antigravity AI Engine     │
+                  └─┬─────────────────┬───────────────┬─┘
+                    │                 │               │
+  ┌─────────────────▼───┐  ┌──────────▼──────────┐  ┌─▼──────────────────┐
+  │ mcp-server-academic │  │ mcp-server-eduvpn   │  │ mcp-server-jupyter │
+  │ (Dialnet/CSIC/Open) │  │ (EduVPN / Network)  │  │ (SageMath/Python)  │
+  └─────────────────────┘  └─────────────────────┘  └────────────────────┘
+```
+
+- **Integration with `mcp-server-academic-spain`:** Provides automated NetworkManager VPN tunnel activation (`eduVPN`) to enable subscription-restricted scientific searches and institutional PDF downloads.
+- **Automated Profile Renewal:** Integrates with a headless Playwright daemon and local Maildir email parser to automate 7-day 2FA web portal profile renewals transparently in the background.
+- **Integration with `agy-bridge`:** Allows remote VPN status monitoring and connection control from mobile devices over Tailscale WireGuard.
+
+---
+
 ## ✨ Features
 
 - **🟢 Connection Monitoring:** Real-time query of active NetworkManager VPN interfaces.
